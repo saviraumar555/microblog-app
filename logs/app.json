@@ -1,0 +1,51 @@
+{"timestamp": "2026-03-31T19:36:17.394876+00:00", "level": "INFO", "message": "Application startup", "logger": "microblog", "event": "app_startup"}
+{"timestamp": "2026-03-31T19:36:17.397032+00:00", "level": "INFO", "message": "Database initialized", "logger": "microblog", "event": "db_initialized"}
+{"timestamp": "2026-03-31T19:38:15.682776Z", "level": "INFO", "logger": "microblog.app", "message": "app_startup", "action": "app_startup"}
+{"timestamp": "2026-03-31T19:38:27.625324Z", "level": "INFO", "logger": "microblog.app", "message": "app_shutdown", "action": "app_shutdown"}
+{"timestamp": "2026-03-31T19:38:28.082313Z", "level": "INFO", "logger": "microblog.app", "message": "app_startup", "action": "app_startup"}
+{"timestamp": "2026-03-31T19:39:33.619683Z", "level": "INFO", "logger": "microblog.app", "message": "app_shutdown", "action": "app_shutdown"}
+{"timestamp": "2026-03-31T19:39:34.116130Z", "level": "INFO", "logger": "microblog.app", "message": "app_startup", "action": "app_startup"}
+{"timestamp": "2026-03-31T19:39:45.670995Z", "level": "INFO", "logger": "microblog.app", "message": "app_shutdown", "action": "app_shutdown"}
+{"timestamp": "2026-03-31T19:39:46.124988Z", "level": "INFO", "logger": "microblog.app", "message": "app_startup", "action": "app_startup"}
+{"timestamp": "2026-03-31T19:41:57.854150Z", "level": "INFO", "logger": "microblog.app", "message": "app_shutdown", "action": "app_shutdown"}
+{"timestamp": "2026-03-31T19:42:16.872260Z", "level": "INFO", "logger": "microblog.app", "message": "app_startup", "action": "app_startup"}
+{"timestamp": "2026-03-31T19:44:54.874162Z", "level": "INFO", "logger": "microblog.app", "message": "app_shutdown", "action": "app_shutdown"}
+{"timestamp": "2026-03-31T19:46:23.014289Z", "level": "INFO", "logger": "microblog.api", "message": "user_signup", "user_id": 1, "username": "alice", "action": "user_signup"}
+{"timestamp": "2026-03-31T19:46:23.030933Z", "level": "INFO", "logger": "microblog.api", "message": "user_signup", "user_id": 1, "username": "alice", "action": "user_signup"}
+{"timestamp": "2026-03-31T19:46:23.034227Z", "level": "Level 400", "logger": "microblog.api", "message": "signup_conflict", "username": "alice", "action": "signup_conflict"}
+{"timestamp": "2026-03-31T19:46:23.051063Z", "level": "INFO", "logger": "microblog.api", "message": "user_signup", "user_id": 1, "username": "alice", "action": "user_signup"}
+{"timestamp": "2026-03-31T19:46:23.056619Z", "level": "INFO", "logger": "microblog.api", "message": "login_success", "user_id": 1, "username": "alice", "action": "login_success"}
+{"timestamp": "2026-03-31T19:46:23.058715Z", "level": "INFO", "logger": "microblog.api", "message": "login_failed", "username": "alice", "action": "login_failed"}
+{"timestamp": "2026-03-31T19:46:23.073235Z", "level": "INFO", "logger": "microblog.api", "message": "user_signup", "user_id": 1, "username": "alice", "action": "user_signup"}
+{"timestamp": "2026-03-31T19:46:23.076314Z", "level": "INFO", "logger": "microblog.api", "message": "login_success", "user_id": 1, "username": "alice", "action": "login_success"}
+{"timestamp": "2026-03-31T19:46:23.083755Z", "level": "INFO", "logger": "microblog.api", "message": "create_post", "user_id": 1, "username": "alice", "action": "create_post"}
+{"timestamp": "2026-03-31T19:46:23.100438Z", "level": "INFO", "logger": "microblog.api", "message": "user_signup", "user_id": 1, "username": "alice", "action": "user_signup"}
+{"timestamp": "2026-03-31T19:46:23.104565Z", "level": "INFO", "logger": "microblog.api", "message": "login_success", "user_id": 1, "username": "alice", "action": "login_success"}
+{"timestamp": "2026-03-31T19:46:23.108960Z", "level": "INFO", "logger": "microblog.api", "message": "create_post", "user_id": 1, "username": "alice", "action": "create_post"}
+{"timestamp": "2026-03-31T19:46:23.115305Z", "level": "INFO", "logger": "microblog.api", "message": "like_post", "user_id": 1, "username": "alice", "action": "like_post"}
+{"timestamp": "2026-03-31T19:46:23.122113Z", "level": "INFO", "logger": "microblog.api", "message": "get_feed", "action": "get_feed"}
+{"timestamp": "2026-03-31T19:46:23.136065Z", "level": "INFO", "logger": "microblog.api", "message": "user_signup", "user_id": 1, "username": "alice", "action": "user_signup"}
+{"timestamp": "2026-03-31T19:46:23.139666Z", "level": "INFO", "logger": "microblog.api", "message": "login_success", "user_id": 1, "username": "alice", "action": "login_success"}
+{"timestamp": "2026-03-31T19:46:23.143731Z", "level": "INFO", "logger": "microblog.api", "message": "create_post", "user_id": 1, "username": "alice", "action": "create_post"}
+{"timestamp": "2026-03-31T19:46:23.148395Z", "level": "INFO", "logger": "microblog.api", "message": "create_post", "user_id": 1, "username": "alice", "action": "create_post"}
+{"timestamp": "2026-03-31T19:46:23.151758Z", "level": "INFO", "logger": "microblog.api", "message": "get_feed", "action": "get_feed"}
+{"timestamp": "2026-03-31T19:47:12.801282Z", "level": "INFO", "logger": "microblog.api", "message": "user_signup", "user_id": 1, "username": "alice", "action": "user_signup"}
+{"timestamp": "2026-03-31T19:47:12.815783Z", "level": "INFO", "logger": "microblog.api", "message": "user_signup", "user_id": 1, "username": "alice", "action": "user_signup"}
+{"timestamp": "2026-03-31T19:47:12.817926Z", "level": "Level 400", "logger": "microblog.api", "message": "signup_conflict", "username": "alice", "action": "signup_conflict"}
+{"timestamp": "2026-03-31T19:47:12.830339Z", "level": "INFO", "logger": "microblog.api", "message": "user_signup", "user_id": 1, "username": "alice", "action": "user_signup"}
+{"timestamp": "2026-03-31T19:47:12.834466Z", "level": "INFO", "logger": "microblog.api", "message": "login_success", "user_id": 1, "username": "alice", "action": "login_success"}
+{"timestamp": "2026-03-31T19:47:12.836572Z", "level": "INFO", "logger": "microblog.api", "message": "login_failed", "username": "alice", "action": "login_failed"}
+{"timestamp": "2026-03-31T19:47:12.848863Z", "level": "INFO", "logger": "microblog.api", "message": "user_signup", "user_id": 1, "username": "alice", "action": "user_signup"}
+{"timestamp": "2026-03-31T19:47:12.851953Z", "level": "INFO", "logger": "microblog.api", "message": "login_success", "user_id": 1, "username": "alice", "action": "login_success"}
+{"timestamp": "2026-03-31T19:47:12.858948Z", "level": "INFO", "logger": "microblog.api", "message": "create_post", "user_id": 1, "username": "alice", "action": "create_post"}
+{"timestamp": "2026-03-31T19:47:12.871614Z", "level": "INFO", "logger": "microblog.api", "message": "user_signup", "user_id": 1, "username": "alice", "action": "user_signup"}
+{"timestamp": "2026-03-31T19:47:12.874181Z", "level": "INFO", "logger": "microblog.api", "message": "login_success", "user_id": 1, "username": "alice", "action": "login_success"}
+{"timestamp": "2026-03-31T19:47:12.878161Z", "level": "INFO", "logger": "microblog.api", "message": "create_post", "user_id": 1, "username": "alice", "action": "create_post"}
+{"timestamp": "2026-03-31T19:47:12.883103Z", "level": "INFO", "logger": "microblog.api", "message": "like_post", "user_id": 1, "username": "alice", "action": "like_post"}
+{"timestamp": "2026-03-31T19:47:12.888774Z", "level": "INFO", "logger": "microblog.api", "message": "get_feed", "action": "get_feed"}
+{"timestamp": "2026-03-31T19:47:12.902043Z", "level": "INFO", "logger": "microblog.api", "message": "user_signup", "user_id": 1, "username": "alice", "action": "user_signup"}
+{"timestamp": "2026-03-31T19:47:12.904984Z", "level": "INFO", "logger": "microblog.api", "message": "login_success", "user_id": 1, "username": "alice", "action": "login_success"}
+{"timestamp": "2026-03-31T19:47:12.908627Z", "level": "INFO", "logger": "microblog.api", "message": "create_post", "user_id": 1, "username": "alice", "action": "create_post"}
+{"timestamp": "2026-03-31T19:47:12.912219Z", "level": "INFO", "logger": "microblog.api", "message": "create_post", "user_id": 1, "username": "alice", "action": "create_post"}
+{"timestamp": "2026-03-31T19:47:12.914656Z", "level": "INFO", "logger": "microblog.api", "message": "get_feed", "action": "get_feed"}
+{"timestamp": "2026-03-31T19:48:13.407551Z", "level": "INFO", "logger": "microblog.app", "message": "app_startup", "action": "app_startup"}
